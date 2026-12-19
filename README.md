@@ -1,145 +1,217 @@
- <h1 align="center">MarketLens</h1>
+<h1 align="center">MarketLens</h1>
 
 <p align="center">
-  Product intelligence and financial forecasting for Amazon sellers.
+  Product Intelligence | Predictive Analytics | Financial Forecasting
+</p>
+
+<p align="center">
+  A data-driven platform designed to help Amazon sellers evaluate
+  product opportunities and make informed inventory and investment decisions.
 </p>
 
 <p align="center">
   <a href="#overview">Overview</a> ·
-  <a href="#features">Features</a> ·
-  <a href="#technology">Technology</a> ·
-  <a href="#getting-started">Getting Started</a> ·
-  <a href="#contributing">Contributing</a>
+  <a href="#key-features">Features</a> ·
+  <a href="#how-it-works">How It Works</a> ·
+  <a href="#technology-stack">Technology</a> ·
+  <a href="#getting-started">Getting Started</a>
 </p>
+
+**Live Demo:** [Explore MarketLens](YOUR_VERCEL_URL)
 
 ![MarketLens landing page](docs/screenshots/landing.png)
 
 ## Overview
 
-MarketLens helps Amazon sellers evaluate product opportunities before investing in inventory.
+MarketLens is a product intelligence and financial forecasting platform
+designed to help Amazon sellers evaluate product opportunities before
+investing in inventory.
 
-The platform combines machine learning, opportunity scoring, and financial forecasting to help users assess product potential, understand market factors, and estimate launch performance.
+The application combines predictive analytics, machine learning, and
+interactive data visualization to assess product potential, estimate
+future demand, and forecast financial performance.
 
-## Features
+MarketLens aims to simplify product research and support more informed
+business decisions by bringing market analysis and financial projections
+into a single platform.
+
+## Business Objectives
+
+- Identify promising product opportunities.
+- Evaluate potential customer demand.
+- Support inventory investment decisions.
+- Estimate revenue, costs, and profitability.
+- Assess the financial feasibility of new product launches.
+- Reduce uncertainty in product selection and business planning.
+
+## Key Features
 
 ### Product Opportunity Scoring
 
-Evaluate product ideas with an opportunity score from 0 to 100, compared against other products in the same category.
+Evaluate potential products using an opportunity score from 0 to 100.
+Products are assessed using characteristics such as pricing, reviews,
+product category, and other market indicators.
 
-MarketLens highlights factors that contribute positively or negatively to a product's score, helping users understand the evaluation.
+The application also provides explanations of the factors that positively
+or negatively influence each product's score.
 
 <p align="center">
-  <img src="docs/screenshots/opportunity-score.png" width="85%" alt="MarketLens product opportunity scoring">
+  <img src="docs/screenshots/opportunity-score.png"
+       width="85%"
+       alt="Product opportunity scoring dashboard">
 </p>
 
 ### Financial Forecasting
 
-Estimate potential revenue, profit, margins, ROI, and break-even performance before launching a product.
+Estimate the potential financial performance of a product before
+committing to a launch.
 
-Explore launch forecasts and compare financial projections across 12-month and 24-month periods.
+Financial projections include:
+
+- Estimated sales and demand
+- Revenue
+- Profit
+- Profit margins
+- Return on investment (ROI)
+- Break-even performance
+
+Users can explore monthly and yearly projections, including 12-month
+and 24-month forecasting periods.
 
 <p align="center">
-  <img src="docs/screenshots/forecasting.png" width="85%" alt="MarketLens financial forecasting">
+  <img src="docs/screenshots/forecasting.png"
+       width="85%"
+       alt="Financial forecasting dashboard">
 </p>
 
-### Other Features
+### Product Discovery
 
-- **Product Discovery** — Browse supported products and explore potential opportunities.
-- **Score Explanations** — Understand the product characteristics influencing an opportunity score.
-- **Launch Feasibility** — Evaluate estimated financial performance and launch considerations.
-- **Monthly and Yearly Forecasts** — Explore financial predictions for supported catalogue products.
-- **User Authentication** — Create an account and sign in with Firebase Authentication.
+Search and explore existing Amazon product listings to identify
+potential market opportunities and evaluate product characteristics.
 
-## Technology
+### Launch Feasibility Analysis
+
+Assess the potential financial viability of launching a new product
+using estimated demand, costs, revenue, and profitability.
+
+### Interactive Dashboard
+
+Visualize product scores, financial metrics, and forecast results
+through interactive charts and an accessible user interface.
+
+### User Authentication
+
+Create an account and securely sign in to access product scoring
+and financial forecasting features.
+
+## How It Works
+
+1. Users search for an existing product or enter a new product idea.
+2. A machine learning model evaluates relevant product characteristics.
+3. The application generates an opportunity score and explains the
+   factors influencing the result.
+4. Financial forecasting models estimate potential sales, revenue,
+   costs, and profitability.
+5. Results are presented through an interactive dashboard to support
+   product selection and business planning.
+
+## Data and Analytics
+
+MarketLens utilizes the Amazon Products Dataset 2023, which contains
+approximately 1.4 million product listings.
+
+Product analysis incorporates factors such as:
+
+- Product pricing
+- Discounts
+- Customer reviews
+- Product categories
+- Product titles
+- Historical purchasing indicators
+
+Machine learning models use these characteristics to evaluate
+product opportunities and generate financial projections.
+
+The application incorporates Random Forest and XGBoost model
+development, along with gradient-boosting models for financial
+forecasting.
+
+## Technology Stack
 
 | Component | Technologies |
 | --- | --- |
-| Frontend | React, JavaScript, Vite, Tailwind CSS |
-| UI | React Router, Recharts, Lucide React, Motion |
-| Authentication | Firebase Authentication |
+| Frontend | React, JavaScript, Tailwind CSS, Vite |
 | Backend | Python, FastAPI |
-| Machine Learning | XGBoost, scikit-learn, Pandas, NumPy |
-| Model Serving | ONNX Runtime, Google Cloud Run |
+| Machine Learning | XGBoost, Random Forest, scikit-learn |
+| Data Analysis | Pandas, NumPy |
+| Data Visualization | Recharts |
+| Authentication | Firebase Authentication |
+| API Hosting | Google Cloud Run |
+| Frontend Deployment | Vercel |
+
+## System Architecture
+
+MarketLens consists of three main components:
+
+- **Frontend:** A React-based web application for product research,
+  financial analysis, and data visualization.
+
+- **Product Scoring API:** A machine learning service that evaluates
+  product opportunities and generates explanatory scores.
+
+- **Financial Forecasting API:** A service that provides estimated
+  sales, revenue, profitability, and other financial projections.
+
+The frontend communicates with both backend services through REST APIs,
+while Firebase provides user authentication.
 
 ## Getting Started
 
 ### Prerequisites
 
 - Git
-- Node.js and npm
-- Python for local backend development
+- Node.js
+- npm
 
 ### Installation
 
-Clone the repository.
+Clone the repository:
 
 ```bash
-git clone https://github.com/aisutd/marketlens.git
-cd marketlens
+git clone https://github.com/vishalbaskar1/marketlens.git
+cd marketlens/frontend
 ```
 
-Install the frontend dependencies.
+Install the required dependencies:
 
 ```bash
-cd frontend
 npm install
 ```
 
-### Environment Configuration
-
-Copy the example environment file.
+Configure the environment variables:
 
 ```bash
 cp .env.example .env.local
 ```
 
-To enable account features, configure Firebase Authentication using the environment variables described in the [frontend documentation](frontend/README.md).
+Add the required Firebase configuration and backend service settings
+to the environment file.
 
-The landing page and anonymous demo can run without Firebase configuration. Account features require a configured Firebase project.
-
-### Running the Frontend
-
-From the `frontend/` directory:
+Start the application:
 
 ```bash
 npm run dev
 ```
 
-Open the local URL displayed in your terminal, typically `http://localhost:5173`.
+Open the local URL displayed in the terminal, typically:
 
-The frontend uses a Vite development proxy to communicate with the backend services. Backend-dependent functionality requires the corresponding services to be available.
+```text
+http://localhost:5173
+```
 
-For additional configuration, see the [frontend development guide](frontend/README.md).
-
-## Backend Services
-
-MarketLens uses two separate FastAPI services for product evaluation and financial forecasting.
-
-### Product Success API
-
-The product success model evaluates product ideas using an XGBoost classifier and generates opportunity scores with explanations.
-
-The scoring API is deployed on Google Cloud Run.
-
-- [API Documentation](https://marketlens-api-643561615020.us-central1.run.app/docs)
-- [Product Success Developer Guide](product_success/README.md)
-
-Local development requires the appropriate Python dependencies, model artifacts, and authentication configuration for protected endpoints.
-
-### Sales Forecasting API
-
-The sales forecasting service provides launch, monthly, and yearly financial predictions for supported products.
-
-Predictions include estimated sales, revenue, profit, margins, ROI, and break-even performance.
-
-The forecasting API is deployed on Google Cloud Run.
-
-- [API Documentation](https://marketlens-api-487300511969.us-central1.run.app/docs)
-- [Sales Forecasting Developer Guide](sales_forecast/README.md)
-
-Local development requires the appropriate Python dependencies, restored model files, and authentication configuration for protected endpoints. Follow its developer guide to run the API locally.
-
-**Data limitations:** Financial forecasting models were trained using simulated sales, cost, and historical data derived from an Amazon product dataset. Reported error ranges are based on held-out model evaluations and are not guaranteed confidence intervals. Real-world forecasting accuracy has not been established.
+The landing page and sample product demonstration can be accessed
+without authentication. Full product scoring and forecasting
+functionality requires authentication and access to the backend services.
 
 ## Project Structure
 
@@ -147,9 +219,6 @@ Local development requires the appropriate Python dependencies, restored model f
 marketlens/
 ├── docs/
 │   └── screenshots/
-│       ├── landing.png
-│       ├── opportunity-score.png
-│       └── forecasting.png
 ├── frontend/
 ├── product_success/
 ├── sales_forecast/
@@ -160,79 +229,29 @@ marketlens/
 
 | Directory | Description |
 | --- | --- |
-| [`frontend/`](frontend/README.md) | React web application, authentication, and user interface |
-| [`product_success/`](product_success/README.md) | Opportunity scoring model and FastAPI service |
-| [`sales_forecast/`](sales_forecast/README.md) | Financial forecasting models and FastAPI service |
-| `docs/screenshots/` | Screenshots used in this README |
+| `frontend/` | Web application and interactive dashboards |
+| `product_success/` | Product opportunity scoring and machine learning |
+| `sales_forecast/` | Sales and financial forecasting |
+| `docs/` | Project documentation and screenshots |
 
-Each component maintains its own documentation, dependencies, and development instructions.
+## Data Limitations
 
-## Development
+Financial forecasts are based on simulated sales, cost, and historical
+data derived from the Amazon product dataset.
 
-### Frontend
+Predictions should be interpreted as estimates rather than guaranteed
+business outcomes. Real-world forecasting accuracy has not been
+established.
 
-From the `frontend/` directory:
+MarketLens is intended to support business research, product evaluation,
+and decision-making rather than replace real-world market validation.
 
-```bash
-npm run lint
-npm run build
-npm run check:categories
-npm run check:score-factors
-npm run test:price-history
-```
+## Future Improvements
 
-### Product Success
-
-From the repository root, with the appropriate Python dependencies installed:
-
-```bash
-pytest product_success/api/tests
-```
-
-See the [Product Success README](product_success/README.md) for additional setup and testing instructions.
-
-### Sales Forecasting
-
-From the `sales_forecast/` directory:
-
-```bash
-python -m pytest -q
-```
-
-See the [Sales Forecasting README](sales_forecast/README.md) for model tests, API tests, and example predictions.
-
-### Docker
-
-The root `Dockerfile` builds the website into a single image and serves it with `vite preview` on port `8080` (or `$PORT` when set). `vite preview` reuses the proxy in [`frontend/vite.config.js`](frontend/vite.config.js), so `/api` and `/api/forecasting` are forwarded to the two live Cloud Run APIs just as they are in `npm run dev`. The image contains no model files and runs neither API itself. See [AIM submission build](#aim-submission-build) for the steps.
-
-`product_success/Dockerfile` and `sales_forecast/Dockerfile` build the two APIs, but they don't build from a fresh clone: they need model files that are not in git. Restore those first, as each component's README describes.
-
-The root `docker-compose.yml` is a placeholder development container. It does not start the frontend or either backend API.
-
-## AIM submission build
-
-From the repository root:
-
-1. Add the Firebase web config, which Vite reads at build time:
-
-   ```bash
-   cp frontend/.env.example frontend/.env.local
-   ```
-
-   Fill in the six `VITE_FIREBASE_*` values. Leave `VITE_MARKETLENS_API_URL` and `VITE_FORECASTING_API_URL` unset, so the app calls `/api` and the proxy forwards those calls. The image also builds without this file, but then sign-in is unavailable, and scoring and forecasting need a signed-in user.
-
-2. Build and run the image:
-
-   ```bash
-   docker build -t marketlens .
-   docker run --rm -p 8080:8080 marketlens
-   ```
-
-   Open `http://localhost:8080`. To listen on another port, set `PORT`, for example `docker run --rm -e PORT=9000 -p 9000:9000 marketlens`.
-
-The container needs outbound internet access to reach the two APIs:
-
-- Scoring: `https://marketlens-api-643561615020.us-central1.run.app/`
-- Forecasting: `https://marketlens-api-487300511969.us-central1.run.app/`
-
-When the image is deployed under a domain other than `localhost`, add that domain to the Firebase project's **Authentication → Settings → Authorized domains**, or sign-in will fail.
+- Integration with live market data.
+- Inventory planning and replenishment recommendations.
+- Supplier cost analysis.
+- Seasonal demand forecasting.
+- Competitor pricing analysis.
+- Scenario-based financial planning.
+- Enhanced forecasting accuracy using real sales data.
