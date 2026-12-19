@@ -17,7 +17,7 @@
   <a href="#getting-started">Getting Started</a>
 </p>
 
-**Live Demo:** [Explore MarketLens](YOUR_VERCEL_URL)
+**Live Demo:** [Explore MarketLens](https://marketlens-vishal.vercel.app)
 
 ![MarketLens landing page](docs/screenshots/landing.png)
 
