@@ -19,6 +19,10 @@
 
 **Live Demo:** [Explore MarketLens](https://marketlens-vishal.vercel.app)
 
+**Demo Video:** watch a full walkthrough of the app on YouTube.
+
+<a href="https://youtu.be/Pd5Fhnlqp78"><img src="https://img.youtube.com/vi/Pd5Fhnlqp78/maxresdefault.jpg" width="720" alt="MarketLens demo video"></a>
+
 ![MarketLens landing page](docs/screenshots/landing.png)
 
 ## Overview
